@@ -24,7 +24,7 @@ ISPs elsewhere can use it too.
   when staff give them. Searches by username, MAC or NAS start on the last 7 days.
 - **Permissions:** "Search session records" and "Session records settings" on the Roles screen (Admin has both;
   roles that had "App settings" get "Session records settings" when the add-on is updated).
-- English and Hindi.
+- English, Hindi, Bengali, Portuguese (Brazil), Indonesian, Urdu and Arabic.
 
 Not yet: NAT logs (customers behind CGNAT), a PDF export.
 
